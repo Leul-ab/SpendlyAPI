@@ -1,3 +1,10 @@
+/**
+ * @swagger
+ * tags:
+ *   name: Analytics
+ *   description: Financial analytics & dashboard
+ */
+
 import express from "express";
 import {
   summary,
@@ -13,13 +20,13 @@ const router = express.Router();
  * @swagger
  * /api/analytics/summary:
  *   get:
- *     summary: Get overall analytics summary
+ *     summary: Get financial summary (income, expense, balance)
  *     tags: [Analytics]
+ *     security:
+ *       - bearerAuth: []
  *     responses:
  *       200:
- *         description: Summary data retrieved successfully
- *       401:
- *         description: Unauthorized
+ *         description: Summary data
  */
 router.get("/summary", authMiddleware, summary);
 
@@ -27,13 +34,13 @@ router.get("/summary", authMiddleware, summary);
  * @swagger
  * /api/analytics/category:
  *   get:
- *     summary: Get analytics by category
+ *     summary: Get expense breakdown by category
  *     tags: [Analytics]
+ *     security:
+ *       - bearerAuth: []
  *     responses:
  *       200:
- *         description: Category analytics retrieved successfully
- *       401:
- *         description: Unauthorized
+ *         description: Category breakdown
  */
 router.get("/category", authMiddleware, category);
 
@@ -41,13 +48,13 @@ router.get("/category", authMiddleware, category);
  * @swagger
  * /api/analytics/monthly:
  *   get:
- *     summary: Get monthly analytics data
+ *     summary: Get monthly income vs expense trends
  *     tags: [Analytics]
+ *     security:
+ *       - bearerAuth: []
  *     responses:
  *       200:
- *         description: Monthly analytics retrieved successfully
- *       401:
- *         description: Unauthorized
+ *         description: Monthly analytics data
  */
 router.get("/monthly", authMiddleware, monthly);
 

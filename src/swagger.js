@@ -24,6 +24,11 @@ const options = {
         },
       },
     },
+    security:[
+      {
+        bearerAuth: [],
+      },
+    ],
   },
   // Path to the API docs (where you'll write your documentation comments)
   apis: ['./src/routes/*.js'], 
