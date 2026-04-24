@@ -1,4 +1,4 @@
-# 💰 Personal Finance API
+# 💰 Spendly API
 
 A **robust and scalable backend API** built with **Node.js, Express, Prisma, and PostgreSQL** for managing personal finances.
 This system allows users to track income and expenses, manage budgets, and gain financial insights through analytics.
@@ -7,7 +7,7 @@ This system allows users to track income and expenses, manage budgets, and gain 
 
 ## 🚀 Overview
 
-The **Personal Finance API** is designed to help users:
+The **Spendly API** is designed to help users:
 
 * Track income and expenses
 * Organize transactions using categories
@@ -117,7 +117,7 @@ src/
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/your-username/personal-finance-api.git
+git clone https://github.com/Leul-ab/Spendly.git
 cd personal-finance-api
 ```
 
