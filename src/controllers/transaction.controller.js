@@ -11,14 +11,17 @@ export const create = async (req, res) =>{
 };
 
 //get all
-export const getAll = async (req, res) =>{
-    try{
-        const transactions = await getTransaction(req.user.id);
+export const getAll = async (req, res) => {
+  try {
+    const result = await getTransaction(
+      req.user.id,
+      req.query
+    );
 
-        res.status(200).json({message: "Transactions retrieved", data: transactions,});
-    }catch (error){
-        res.status(500).json({message: "Error retrieving transactions", error: error.message,});
-    }
+    res.status(200).json(result);
+  } catch (error) {
+    res.status(400).json({ message: error.message });
+  }
 };
 
 //delete
