@@ -1,0 +1,29 @@
+### Register User
+POST http://localhost:8000/api/auth/register
+Content-Type: application/json
+
+{
+    "name": "Leul",
+    "email": "leul@example.com",
+    "password": "@1234"
+}
+
+### Login User
+POST http://localhost:8000/api/auth/login
+Content-Type: application/json
+
+{
+    "email": "leul@example.com",
+    "password": "@1234"
+}
+
+### transaction
+POST http://localhost:8000/api/transactions
+Content-Type: application/json
+Authorization: Bearer
+
+{
+    "amount": 100,
+    "type": "income",
+    "description": "Salary"
+}
